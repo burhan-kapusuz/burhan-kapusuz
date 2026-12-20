@@ -1,7 +1,7 @@
 <h1 align="center">Merhaba 👋, ben Burhan Kapusuz</h1>
 <p align="center">
   <strong>Bilgisayar Teknolojisi Öğrencisi (1. Sınıf)</strong><br>
-  Yazılım Geliştirme • Yapay Zeka • Robotik
+  Yazılım • Yapay Zeka • Robotik
 </p>
 
 <p align="center">
@@ -12,13 +12,7 @@
 
 ---
 
-### Şu Sıralar Odaklandıklarım
-- 🌱 **Öğrenme ve Hedef:** Python, ROS, C++ ve Yapay Zeka Temelleri
-- 🛠️ **Akademik Temel:** C, HTML, CSS, PHP ve temel algoritma/veri yapıları
-
-### Teknolojiler ve Araçlar
-
-**Temel / Kullandıklarım**
+### Bilgimin Olduğu ve Geliştirmeye Devam Ettiğim Teknolojiler
 <p>
   <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="36" height="36" />
@@ -29,34 +23,41 @@
   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="36" height="36" />
   </a>
+  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="36" height="36" />
+  </a>
   <a href="https://www.php.net" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="36" height="36" />
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="36" height="36" />
-  </a>
-</p>
-
-**Öğrenme & Hedef Aşamasındakiler**
-<p>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="36" height="36" />
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="36" height="36" />
-  </a>
-  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" width="36" height="36" />
   </a>
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="36" height="36" />
   </a>
 </p>
 
-### Çalışma Alanım
-- Okul ödevleri ve algoritma pratiklerini temiz `README` ile depolamak
-- C/C++ ve Arduino tarafında sensör/kontrol mantığı kurmak
-- Python ile veri işleme ve yapay zeka temellerine geçmek
+### İlgi Duyduğum ve Öğrenmeye Odaklandığım Alanlar
+<p>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="36" height="36" />
+  </a>
+  <a href="https://www.python.org" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="36" height="36" />
+  </a>
+  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="36" height="36" />
+  </a>
+  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="36" height="36" />
+  </a>
+  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" width="36" height="36" />
+  </a>
+  <a href="https://developer.android.com" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="Android" width="36" height="36" />
+  </a>
+  <a href="https://www.ros.org/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS" height="36" />
+  </a>
+</p>
 
 <!-- Düzenli commit serisi oluştuğunda aktif edebilirsin:
 <p align="center">
