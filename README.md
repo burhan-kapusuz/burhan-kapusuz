@@ -1,3 +1,9 @@
+<p align="center">
+  <img class="fcukgy fcukgx fcuf1q fcugii fcukg1" fetchpriority="low" alt="Kapak fotoğrafı" src="https://media.licdn.com/dms/image/v2/D5616AQGMAnCVLXkeQA/profile-displaybackgroundimage-shrink_200_800/B56aKZbgSeHwAQ-/0/1797870454231?e=1799280000&amp;v=beta&amp;t=qrbT5jhWxBOC_vuCVcWGH6I3pRVAoYnd38EUP6sS5y4" data-loaded="true">
+</p>
+
+
+
 <h1 align="center">Merhaba 👋, ben Burhan Kapusuz</h1>
 <p align="center">
   <strong>Bilgisayar Teknolojisi Öğrencisi (1. Sınıf)</strong><br>
